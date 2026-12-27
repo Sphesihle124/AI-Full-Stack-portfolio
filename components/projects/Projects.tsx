@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ExternalLink, Github, Video } from "lucide-react";
+import { ExternalLink, Video } from "lucide-react";
 import Image from "next/image";
 
 const containerVariants = {
@@ -82,7 +82,6 @@ const projects = [
     tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Shadcn/UI", "Framer Motion", "OpenAI API", "Vercel", "Git", "GitHub"],
     image: "/projects/project-4.png",
     liveDemo: "https://initial-ai-full-stack-portfolio.vercel.app",
-    github: "https://github.com/Sphesihle124/Initial-AI-Full-Stack-portfolio",
   },
   {
     name: "Uniconnect Crossplatform App",
@@ -98,7 +97,6 @@ const projects = [
     tech: ["Flutter", "Dart", "TypeScript", "Node.js", "Playwright", "RESTful APIs", "GitHub", "Supabase", "Web Scraping", "PayFast", "PostgreSQL"],
     image: "/projects/crossplatform.png",
     liveDemo: "https://www.youtube.com/watch?v=qyz52zhPFk8",
-    github: "https://github.com/Sphesihle124/uniconnect",
   },
 ];
 
@@ -261,19 +259,6 @@ export default function Projects() {
                   >
                     <Video className="w-4 h-4 transition-transform duration-300 group-hover/btn:scale-110" />
                     Demo Video
-                  </motion.a>
-                )}
-                {project.github && (
-                  <motion.a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group/btn flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-gray-300 bg-gray-900/50 hover:bg-gray-800/60 border border-gray-700/50 rounded-xl transition-all duration-300 hover:border-gray-600/50 hover:shadow-md hover:shadow-gray-900/50"
-                    whileHover={{ scale: 1.03, y: -1 }}
-                    whileTap={{ scale: 0.97 }}
-                  >
-                    <Github className="w-4 h-4 transition-transform duration-300 group-hover/btn:scale-110" />
-                    GitHub
                   </motion.a>
                 )}
               </div>
